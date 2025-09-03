@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Keyboard Shortcuts - Settings</title>
+    <link rel="stylesheet" href="options.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🚀 Gemini Keyboard Shortcuts</h1>
+            <p class="subtitle">Customize your keyboard shortcuts for Google Gemini</p>
+        </header>
+
+        <main class="main-content">
+            <section class="settings-section">
+                <h2>Focus Input Shortcut</h2>
+                <p class="description">
+                    Set a custom keyboard shortcut to quickly focus on Gemini's input field. 
+                    The shortcut will only work when you're not already typing in an input field.
+                </p>
+
+                <div class="shortcut-config">
+                    <div class="input-group">
+                        <label for="shortcut-input" class="input-label">
+                            Press your desired key combination:
+                        </label>
+                        <div class="shortcut-input-container">
+                            <input 
+                                type="text" 
+                                id="shortcut-input" 
+                                class="shortcut-input" 
+                                placeholder="Press keys to set shortcut..."
+                                readonly
+                            >
+                            <button id="clear-shortcut" class="clear-button" title="Clear shortcut">
+                                ✕
+                            </button>
+                        </div>
+                        <div class="shortcut-display" id="shortcut-display">
+                            <span class="current-shortcut">Current: <strong id="current-shortcut-text">i</strong></span>
+                        </div>
+                    </div>
+
+                    <div class="modifier-options">
+                        <h3>Modifier Keys</h3>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="ctrl-modifier" class="modifier-checkbox">
+                                <span class="checkmark"></span>
+                                Ctrl
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="alt-modifier" class="modifier-checkbox">
+                                <span class="checkmark"></span>
+                                Alt
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="shift-modifier" class="modifier-checkbox">
+                                <span class="checkmark"></span>
+                                Shift
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="meta-modifier" class="modifier-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="meta-key-name">Cmd</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="validation-feedback" id="validation-feedback">
+                        <!-- Validation messages will appear here -->
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <button id="save-settings" class="btn btn-primary">
+                        💾 Save Settings
+                    </button>
+                    <button id="reset-settings" class="btn btn-secondary">
+                        🔄 Reset to Default
+                    </button>
+                    <button id="test-shortcut" class="btn btn-tertiary">
+                        🧪 Test Shortcut
+                    </button>
+                </div>
+
+                <div class="status-message" id="status-message">
+                    <!-- Status messages will appear here -->
+                </div>
+            </section>
+
+            <section class="help-section">
+                <h2>💡 Tips & Guidelines</h2>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h3>🎯 Best Practices</h3>
+                        <ul>
+                            <li>Use simple, memorable key combinations</li>
+                            <li>Avoid conflicting with browser shortcuts</li>
+                            <li>Single letters work great (like 'i', 'f', 'g')</li>
+                            <li>Test your shortcut after setting it</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <h3>⚠️ Avoid These</h3>
+                        <ul>
+                            <li>Ctrl+F (Find in page)</li>
+                            <li>Ctrl+T (New tab)</li>
+                            <li>Ctrl+W (Close tab)</li>
+                            <li>Alt+Tab (Switch apps)</li>
+                        </ul>
+                    </div>
+                    <div class="tip-card">
+                        <h3>🔧 How It Works</h3>
+                        <ul>
+                            <li>Shortcut only works on Gemini pages</li>
+                            <li>Won't interfere when typing in inputs</li>
+                            <li>Automatically focuses and positions cursor</li>
+                            <li>Settings sync across Firefox instances</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section class="examples-section">
+                <h2>📝 Example Shortcuts</h2>
+                <div class="examples-grid">
+                    <div class="example-item">
+                        <span class="example-key">i</span>
+                        <span class="example-desc">Simple and vim-like (default)</span>
+                    </div>
+                    <div class="example-item">
+                        <span class="example-key">f</span>
+                        <span class="example-desc">F for "focus"</span>
+                    </div>
+                    <div class="example-item">
+                        <span class="example-key">g</span>
+                        <span class="example-desc">G for "Gemini"</span>
+                    </div>
+                    <div class="example-item">
+                        <span class="example-key">Ctrl + I</span>
+                        <span class="example-desc">With modifier for safety</span>
+                    </div>
+                    <div class="example-item">
+                        <span class="example-key">Alt + F</span>
+                        <span class="example-desc">Alt + Focus</span>
+                    </div>
+                    <div class="example-item">
+                        <span class="example-key">Shift + Space</span>
+                        <span class="example-desc">Spacebar with modifier</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>
+                <strong>Gemini Keyboard Shortcuts</strong> v1.1 | 
+                <a href="https://gemini.google.com" target="_blank">Open Gemini</a> | 
+                Made with ❤️ for productivity
+            </p>
+        </footer>
+    </div>
+
+    <script src="options.js"></script>
+</body>
+</html>
